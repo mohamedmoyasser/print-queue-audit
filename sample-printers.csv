@@ -1,0 +1,9 @@
+Name,DriverName,PortName,PrinterStatus,WorkOffline,Shared,Published,JobCount
+Reception HP,HP Universal Printing PCL 6,IP_10.20.1.21,Normal,False,True,False,0
+Floor1 Xerox,Xerox GPD PCL6,IP_10.20.1.22,Error,False,True,False,2
+Floor2 Brother,Brother Mono Laser,IP_10.20.1.23,Normal,True,True,False,5
+Floor2 Brother Copy,Brother Mono Laser,IP_10.20.1.23,Normal,False,True,False,0
+Warehouse Zebra,ZDesigner ZPL,WSD-1a2b3c4d,Normal,False,False,False,0
+Accounts HP,HP Universal Printing PCL 6,IP_10.20.1.25,Paused,False,True,False,1
+Archive Canon,Canon Generic Plus PCL6,IP_10.20.1.26,Normal,False,True,False,0
+Meeting Room Epson,Epson ESC/P-R,IP_10.20.1.27,Normal,False,True,False,0
